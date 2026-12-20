@@ -1,7 +1,7 @@
 namespace widgets_date;
 
 import std;
-import .internal.core;
+import .internal.widgets_date_core;
 
 struct DatePicker {
     min_ymd:      i64  = 20200101,
@@ -28,14 +28,14 @@ fn pick_date(p: DatePicker&, year: i64, month: i64, day: i64) -> DateResult {
     if p.disabled {
         return DateResult { ok: false, rc: 1, ymd: p.selected_ymd };
     }
-    let max_d = core::days_in_month(year, month);
+    let max_d = widgets_date_core::days_in_month(year, month);
     if year < 1900 || year > 2200 || max_d == 0 {
         return DateResult { ok: false, rc: 2, ymd: p.selected_ymd };
     }
     if day < 1 || day > max_d {
         return DateResult { ok: false, rc: 2, ymd: p.selected_ymd };
     }
-    let ymd = core::pack_ymd(year, month, day);
+    let ymd = widgets_date_core::pack_ymd(year, month, day);
     if ymd < p.min_ymd || ymd > p.max_ymd {
         return DateResult { ok: false, rc: 3, ymd: p.selected_ymd };
     }

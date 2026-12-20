@@ -1,4 +1,4 @@
-namespace core;
+namespace widgets_date_core;
 
 fn is_leap(year: i64) -> bool {
     return (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0);
