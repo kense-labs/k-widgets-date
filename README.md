@@ -1,6 +1,6 @@
 # k-widgets-date
 
-K1229 · 日期选择器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1229 · 日期选择器 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 公历日期选择器，严格验证闰年二月天数、最小/最大可选日期区间与禁用状态并拒绝非法日期。
 
@@ -11,7 +11,7 @@ K1229 · 日期选择器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import widgets_date;`：
 
 ```sh
-k add kense-labs/k-widgets-date --version "^0.1.0"
+k add kense-labs/k-widgets-date --version "^0.1.1"
 k lock
 k audit
 ```
