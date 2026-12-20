@@ -1,6 +1,6 @@
 package {
     name = "widgets_date"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1229 K 日期选择器 (用户界面 / 通用控件)"
