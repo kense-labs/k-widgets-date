@@ -16,7 +16,7 @@ struct DateResult {
     ymd: i64  = 0,
 }
 
-fn date_diagnostic(rc: i64) -> const u8[:] {
+inline fn date_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "picker_disabled"; }
     if rc == 2 { return "invalid_calendar_date"; }
@@ -24,7 +24,7 @@ fn date_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn pick_date(p: DatePicker&, year: i64, month: i64, day: i64) -> DateResult {
+inline fn pick_date(p: DatePicker&, year: i64, month: i64, day: i64) -> DateResult {
     if p.disabled {
         return DateResult { ok: false, rc: 1, ymd: p.selected_ymd };
     }
